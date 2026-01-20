@@ -1,0 +1,17 @@
+
+> stitchdesignapp@1.0.0 web
+> expo start --web
+
+Starting project at /app/StitchDesignApp
+React Compiler enabled
+Starting Metro Bundler
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 85.9% (891/979)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 88.5% ( 930/1006)
+λ Bundled 4245ms node_modules/expo-router/node/render.js (1153 modules)
+Web Bundled 5530ms node_modules/expo-router/entry.js (1202 modules)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95.7% (1177/1203)
+Web Bundled 1515ms node_modules/expo-router/entry.js (1203 modules)
+ LOG  [web] Logs will appear in the browser console
